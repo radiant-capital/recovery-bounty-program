@@ -26,8 +26,8 @@ This repository provides a standardized template for submitting information to t
   - Discord: 
   - Telegram: 
 - **Participant Type:**
-  - [ ] Bounty Hunter / Ethical Hacker / Security Researcher (20% Bounty)
-  - [ ] Exchange / Mixer / Bridge / Off-Ramp / Regulated Platform (5% Bounty)
+  - [ ] Bounty Hunter / Ethical Hacker / Security Researcher **(20% Bounty)**
+  - [ ] Exchange / Mixer / Bridge / Off-Ramp / Regulated Platform **(5% Bounty)**
   - [ ] Law Enforcement (non-bounty eligible)
 
 ---
@@ -50,10 +50,12 @@ Provide a detailed explanation of your report, such as:
 
 ## ✅ 5. Acknowledgments & Disclaimers
 By submitting, you confirm:
-- You are **not involved** with the exploit or attackers.
-- You have acted **lawfully** and in compliance with AML/KYC/CTF and sanctions regulations.
-- Submission **does not guarantee** a bounty; all approvals are at Radiant Capital’s discretion.
-- You agree to keep all investigative details **confidential** unless authorized.
+- You are not the attacker, an affiliate, or acting on behalf of the attacker.
+- You are not located in a sanctioned jurisdiction (OFAC, EU, UN, UK lists).
+- You have acted lawfully and in compliance with AML/KYC/CTF and sanctions regulations.
+- Submission does not guarantee a bounty, and you acknowledge Radiant Capital’s right to determine bounty eligibility, proportionality, and timing at its sole discretion.
+- You agree to keep all investigative details confidential unless authorized.
+- You understand that no bounty will be issued until funds are successfully returned to the Admin Multisig Wallet on Mainnet at 0x0235a22a38Dd09291800e097bD2ebE6e3b4d5F04.
 
 ---
 
